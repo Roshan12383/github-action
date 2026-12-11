@@ -5,10 +5,10 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - name: get-repo-code
-        uses: action/checkout@v4
+        uses: actions/checkout@v4
 
       - name: validate html file
-        uses: test -f index.html
+        run: test -f index.html
 
       - name: validate js file
-        uses: test -f script.js
+        run: test -f script.js
