@@ -1,7 +1,7 @@
 name: Jobs Test
 on: 
   workflow_run: 
-    workflow: [First Workflow]
+    workflow: ["First Workflow"]
     types:
       - completed 
 jobs: 
